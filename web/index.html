@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deteksi Tumor Otak</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="page-head">
+      <p class="eyebrow">Brain Tumor MRI Classifier</p>
+      <h1>Deteksi Tumor Otak</h1>
+      <p class="subtitle">Unggah citra MRI otak untuk mendapatkan prediksi tumor atau non-tumor.</p>
+    </header>
+
+    <section class="workspace">
+      <form class="panel" id="predictionForm">
+        <div class="field">
+          <label for="imageInput">File MRI</label>
+          <input id="imageInput" name="image" type="file" accept=".jpg,.jpeg,.png,image/jpeg,image/png" required>
+        </div>
+
+        <div class="preview-frame">
+          <img id="previewImage" class="hidden" alt="Preview gambar MRI">
+          <span id="previewPlaceholder">Belum ada gambar</span>
+        </div>
+
+        <button id="submitButton" type="submit">Prediksi Gambar</button>
+        <p class="note">Untuk pembelajaran. Hasil aplikasi bukan diagnosis medis.</p>
+      </form>
+
+      <section class="panel result-panel" id="resultPanel" aria-live="polite">
+        <p class="eyebrow">Hasil Prediksi</p>
+        <h2 id="resultText">Menunggu gambar</h2>
+        <p id="messageText" class="message">Pilih gambar MRI lalu jalankan prediksi.</p>
+
+        <dl class="metrics hidden" id="metricsBox">
+          <div>
+            <dt>Probabilitas Tumor</dt>
+            <dd id="tumorProbability">-</dd>
+          </div>
+          <div>
+            <dt>Probabilitas Non-Tumor</dt>
+            <dd id="noTumorProbability">-</dd>
+          </div>
+          <div>
+            <dt>Kepercayaan</dt>
+            <dd id="confidenceText">-</dd>
+          </div>
+        </dl>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

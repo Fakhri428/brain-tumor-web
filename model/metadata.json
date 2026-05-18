@@ -1,0 +1,61 @@
+{
+  "image_size": [
+    64,
+    64
+  ],
+  "labels": {
+    "no": 0,
+    "yes": 1
+  },
+  "class_names": {
+    "0": "Tidak Terdeteksi Tumor Otak",
+    "1": "Terdeteksi Tumor Otak"
+  },
+  "dataset_total": 253,
+  "dataset_counts": {
+    "no": 98,
+    "yes": 155
+  },
+  "test_size": 0.2,
+  "pca_components": 80,
+  "accuracy": 0.8431,
+  "classification_report": {
+    "no_tumor": {
+      "precision": 0.7727272727272727,
+      "recall": 0.85,
+      "f1-score": 0.8095238095238095,
+      "support": 20.0
+    },
+    "tumor": {
+      "precision": 0.896551724137931,
+      "recall": 0.8387096774193549,
+      "f1-score": 0.8666666666666667,
+      "support": 31.0
+    },
+    "accuracy": 0.8431372549019608,
+    "macro avg": {
+      "precision": 0.8346394984326019,
+      "recall": 0.8443548387096774,
+      "f1-score": 0.8380952380952381,
+      "support": 51.0
+    },
+    "weighted avg": {
+      "precision": 0.8479931157415943,
+      "recall": 0.8431372549019608,
+      "f1-score": 0.8442577030812325,
+      "support": 51.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      17,
+      3
+    ],
+    [
+      5,
+      26
+    ]
+  ],
+  "sklearn_version": "1.6.0",
+  "skipped_files": []
+}
